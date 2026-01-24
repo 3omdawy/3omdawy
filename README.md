@@ -9,7 +9,7 @@ I design and build full-stack web applications—from UX and API design to syste
 ### Recent Work
 
 - 🌐 **Educational Platform**: Created [madraset-elshamamsa.com](https://madraset-elshamamsa.com)—292k users in 2024, 87.5% organic traffic
-- 🤖 **AI Integration**: Built end-to-end AI service with conversational UX, Celery workflows, and OpenRouter integration
+- 🤖 **AI Integration**: Built end-to-end AI services with conversational UX, Celery workflows, and OpenRouter integration
 - 📊 **Fleet Management Platform**: Real-time telemetry visualization with Next.js, NestJS, PostgreSQL, and InfluxDB
 
 ### Tech Stack
