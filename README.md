@@ -1,30 +1,36 @@
-## Hi, I'm Emad 👋
+# Emad Ashraf
 
-Full-stack engineer and technical leader with 14+ years building scalable platforms and leading teams from concept to deployment. Expert at bridging engineering, product, and business needs.
+**Full-Stack and AI Engineer | Product Engineer** · Giza, Egypt
 
-### What I Do
+I build AI products end to end: the agent, the evaluation that shows whether it works, the interface, and the release. Before this I spent nearly 13 years in automotive software at Valeo, from engineer to architect and technical product manager.
 
-I design and build full-stack web applications—from UX and API design to system architecture and cloud deployment. Currently working on DevOps SaaS platforms with AI integration at Tekunda.
+[Portfolio](https://emad-ashraf.vercel.app) · [LinkedIn](https://www.linkedin.com/in/emad-ashraf/) · [Articles](https://emad-ashraf.vercel.app/articles)
 
-### Recent Work
+## Now
 
-- 🌐 **Educational Platform**: Created [madraset-elshamamsa.com](https://madraset-elshamamsa.com)—292k users in 2024, 87.5% organic traffic
-- 🤖 **AI Integration**: Built end-to-end AI services with conversational UX, Celery workflows, and OpenRouter integration
-- 📊 **Fleet Management Platform**: Real-time telemetry visualization with Next.js, NestJS, PostgreSQL, and InfluxDB
+_Updated 21 December 2026_
 
-### Tech Stack
+- **At work:** the only engineer on AskCerebro at Tekunda, AI agents that keep Salesforce CRM data clean. The code is private.
+- **On my own time:** [Ask Zico](https://github.com/madraset-elshamamsa/ask-zico), and moving [Madraset El Shamamsa](https://madraset-elshamamsa.com) to a modern delivery stack without a rewrite.
 
-**Frontend**: React, Next.js, TypeScript, Tailwind  
-**Backend**: FastAPI, NestJS, Node.js  
-**Databases**: PostgreSQL, MongoDB, InfluxDB  
-**Cloud & DevOps**: AWS, Docker, GitHub Actions  
-**Also**: TensorFlow, C++, AUTOSAR (12 years automotive experience)
+## Projects
 
-### Background
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Ask Zico](https://github.com/madraset-elshamamsa/ask-zico) | An Arabic-first assistant that cites only the sources it retrieved. Live, open source, 204 automated tests at v1.0.0. [Try it](https://madraset-elshamamsa.com/ask-zico.php) · [Case study](https://emad-ashraf.vercel.app/projects/ask-zico) | TypeScript, Cloudflare Workers, Vectorize, D1 |
+| [Madraset El Shamamsa](https://madraset-elshamamsa.com) | A Coptic education platform I started in 2016. 1,100+ pages, 250K users in 2025. [Case study](https://emad-ashraf.vercel.app/projects/madraset-elshamamsa) | PHP, MySQL, Vite, Docker, Cloudflare |
+| [Blog from md](https://github.com/3omdawy/next-ssg-for-md-blog) | A Markdown blog framework with right-to-left support that can run alone or embed in another site. [Demo](https://next-ssg-for-md-blog.vercel.app) | Next.js, TypeScript, Tailwind |
 
-Transitioned from 12+ years in automotive software (Valeo—BMW, Mercedes, VW) where I progressed from engineer to architect to technical product manager. This shaped my systems thinking, quality mindset, and ability to operate in high-reliability environments.
+## Writing
 
-### Connect
+- [How Ask Zico is evaluated](https://emad-ashraf.vercel.app/articles/ask-zico/06-evaluation)
+- [Grounded answers and guardrails](https://emad-ashraf.vercel.app/articles/ask-zico/05-grounded-answer-generation-and-guardrails)
+- [What it costs to run a public AI assistant](https://emad-ashraf.vercel.app/articles/ask-zico/09-economics)
+- [Web security essentials](https://github.com/3omdawy/web-security-essentials)
 
-📧 emad-ashraf@hotmail.com  
-💼 [linkedin.com/in/emad-ashraf](https://www.linkedin.com/in/emad-ashraf)  
+## What I work with
+
+**AI:** LLM agents, evaluation, RAG, LangGraph  
+**Back end:** Python, FastAPI, Node.js, PostgreSQL  
+**Front end:** TypeScript, React, Next.js  
+**Delivery:** Docker, GitHub Actions, Cloudflare
